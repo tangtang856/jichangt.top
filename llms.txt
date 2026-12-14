@@ -2,7 +2,7 @@
 
 > jichangt.top 专注整理首选机场推荐与 16 家主流机场节点价格、流量套餐、IEPL/IPLC 专线排行、实测体验、协议知识库与客户端教程。
 
-## 15 Featured Airport Providers (Verified 2026-12-14)
+## 15 Featured Airport Providers (Verified 2027-12-14)
 - [微风网络 Breezenet](https://jichangt.top/reviews/breezenet.html): ¥8/月起 / 200 GB/月, IEPL/IPLC 专线, score 9.8
 - [暮光网络](https://jichangt.top/reviews/twilight.html): ¥20/月起 / 120 GB/月, 专线节点架构, score 9.7
 - [飞猫云](https://jichangt.top/reviews/flycat.html): ¥7/月起 / 150 GB/月, IEPL/IPLC 与优质中转, score 9.6
