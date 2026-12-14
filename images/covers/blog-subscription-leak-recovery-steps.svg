@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#172554"/>
+  <rect x="28" y="28" width="904" height="484" rx="14" fill="#1e3a8a" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="28" y="28" width="8" height="484" rx="4" fill="#60a5fa"/>
+  <text x="72" y="106" fill="#60a5fa" font-family="ui-monospace, monospace" font-size="16" font-weight="700">06 / BLOG · 专题观察 · #187</text>
+  <text x="72" y="182" fill="#eff6ff" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">怀疑订阅链接泄露导致流量暴涨？</text>
+  <text x="72" y="232" fill="#eff6ff" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">三步重置订阅与止损操作</text>
+  <rect x="72" y="268" width="72" height="5" rx="2.5" fill="#60a5fa"/>
+  <text x="72" y="320" fill="#bfdbfe" font-family="system-ui, sans-serif" font-size="17">jichangt.top · 独立图文与实测档案</text>
+  <rect x="72" y="420" width="210" height="40" rx="8" fill="#172554" stroke="#1d4ed8"/>
+  <text x="92" y="446" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="15" font-weight="700">VERIFIED 2026-12</text>
+  <g><line x1="575" y1="435" x2="885" y2="435" stroke="#1d4ed8" stroke-width="2"/><rect x="590" y="303" width="30" height="132" rx="5" fill="#60a5fa" opacity="0.65"/><rect x="638" y="274" width="30" height="161" rx="5" fill="#93c5fd" opacity="0.77"/><rect x="686" y="385" width="30" height="50" rx="5" fill="#60a5fa" opacity="0.89"/><rect x="734" y="356" width="30" height="79" rx="5" fill="#93c5fd" opacity="0.65"/><rect x="782" y="327" width="30" height="108" rx="5" fill="#60a5fa" opacity="0.77"/><rect x="830" y="298" width="30" height="137" rx="5" fill="#93c5fd" opacity="0.89"/></g>
+</svg>

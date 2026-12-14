@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0b1120"/>
+  <rect x="56" y="56" width="1088" height="518" rx="12" fill="#131c31" stroke="#1f2b45" stroke-width="2"/>
+  <rect x="56" y="56" width="8" height="518" fill="#10b981"/>
+  <text x="110" y="135" fill="#10b981" font-family="ui-monospace, monospace" font-size="20" font-weight="700">JICHANGT.TOP · EDITORIAL PORTAL</text>
+  <text x="110" y="225" fill="#ffffff" font-family="system-ui, sans-serif" font-size="52" font-weight="800">首选机场推荐与节点评测门户</text>
+  <text x="110" y="286" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="25">方案对比 · 评分排行 · 晚高峰实测 · 协议知识 · 客户端教程</text>
+  <g transform="translate(110, 355)">
+    <rect width="230" height="145" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="24" y="48" fill="#10b981" font-family="ui-monospace, monospace" font-size="18" font-weight="700">01 / RECOMMEND</text>
+    <text x="24" y="88" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">机场推荐</text>
+    <text x="24" y="120" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="15">按场景理性选型</text>
+    <rect x="255" width="230" height="145" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="279" y="48" fill="#10b981" font-family="ui-monospace, monospace" font-size="18" font-weight="700">02 / RANKING</text>
+    <text x="279" y="88" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">机场排行</text>
+    <text x="279" y="120" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="15">公开权重与核验</text>
+    <rect x="510" width="230" height="145" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="534" y="48" fill="#10b981" font-family="ui-monospace, monospace" font-size="18" font-weight="700">03 / REVIEWS</text>
+    <text x="534" y="88" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">机场测评</text>
+    <text x="534" y="120" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="15">晚高峰实测方法</text>
+    <rect x="765" width="230" height="145" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="789" y="48" fill="#10b981" font-family="ui-monospace, monospace" font-size="18" font-weight="700">04 / GUIDES</text>
+    <text x="789" y="88" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">知识与教程</text>
+    <text x="789" y="120" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="15">协议与分流上手</text>
+  </g>
+</svg>

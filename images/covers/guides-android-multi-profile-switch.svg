@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#0c192c"/>
+  <rect x="28" y="28" width="904" height="484" rx="14" fill="#172a45" stroke="#233554" stroke-width="2"/>
+  <rect x="28" y="28" width="8" height="484" rx="4" fill="#64ffda"/>
+  <text x="72" y="106" fill="#64ffda" font-family="ui-monospace, monospace" font-size="16" font-weight="700">05 / GUIDE · 实操教程 · #035</text>
+  <text x="72" y="182" fill="#e6f1ff" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">Android 客户端管理多份</text>
+  <text x="72" y="232" fill="#e6f1ff" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">机场订阅（主力 + 备用）切…</text>
+  <rect x="72" y="268" width="72" height="5" rx="2.5" fill="#64ffda"/>
+  <text x="72" y="320" fill="#8892b0" font-family="system-ui, sans-serif" font-size="17">jichangt.top · 独立图文与实测档案</text>
+  <rect x="72" y="420" width="210" height="40" rx="8" fill="#0c192c" stroke="#233554"/>
+  <text x="92" y="446" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="15" font-weight="700">VERIFIED 2026-12</text>
+  <g>
+        <polygon points="580,430 580,270 630,295 680,320 730,345 780,370 830,230 880,255 880,430" fill="#64ffda" opacity="0.14"/>
+        <polyline points="580,270 630,295 680,320 730,345 780,370 830,230 880,255" fill="none" stroke="#64ffda" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="580" cy="270" r="5" fill="#38bdf8"/><circle cx="630" cy="295" r="5" fill="#38bdf8"/><circle cx="680" cy="320" r="5" fill="#38bdf8"/><circle cx="730" cy="345" r="5" fill="#38bdf8"/><circle cx="780" cy="370" r="5" fill="#38bdf8"/><circle cx="830" cy="230" r="5" fill="#38bdf8"/><circle cx="880" cy="255" r="5" fill="#38bdf8"/>
+      </g>
+</svg>

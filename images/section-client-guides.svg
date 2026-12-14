@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#0b1120"/>
+  <rect x="36" y="36" width="888" height="468" rx="10" fill="#131c31" stroke="#1f2b45" stroke-width="2"/>
+  <rect x="36" y="36" width="888" height="6" fill="#f59e0b"/>
+  <text x="80" y="112" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="17" font-weight="700">05 // CLIENT GUIDES</text>
+  <text x="80" y="162" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="800">多平台客户端配置与排障步骤</text>
+  <g transform="translate(80, 232)">
+    <rect width="175" height="135" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="87" y="54" text-anchor="middle" fill="#10b981" font-family="ui-monospace, monospace" font-size="18" font-weight="700">STEP 01</text>
+    <text x="87" y="92" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16">复制订阅链接</text>
+    <rect x="208" width="175" height="135" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="295" y="54" text-anchor="middle" fill="#10b981" font-family="ui-monospace, monospace" font-size="18" font-weight="700">STEP 02</text>
+    <text x="295" y="92" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16">导入客户端</text>
+    <rect x="416" width="175" height="135" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="503" y="54" text-anchor="middle" fill="#10b981" font-family="ui-monospace, monospace" font-size="18" font-weight="700">STEP 03</text>
+    <text x="503" y="92" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16">开启规则分流</text>
+    <rect x="624" width="175" height="135" rx="8" fill="#0b1120" stroke="#f59e0b"/>
+    <text x="711" y="54" text-anchor="middle" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="18" font-weight="700">STEP 04</text>
+    <text x="711" y="92" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16">测速与排障</text>
+  </g>
+</svg>

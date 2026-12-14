@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#0b1120"/>
+  <rect x="36" y="36" width="888" height="468" rx="10" fill="#131c31" stroke="#1f2b45" stroke-width="2"/>
+  <rect x="36" y="36" width="888" height="6" fill="#10b981"/>
+  <text x="80" y="112" fill="#10b981" font-family="ui-monospace, monospace" font-size="17" font-weight="700">06 // EDITORIAL BLOG</text>
+  <text x="80" y="162" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="800">使用经验、避坑笔记与专题观察</text>
+  <rect x="80" y="218" width="800" height="58" rx="6" fill="#0b1120" stroke="#1f2b45"/>
+  <text x="108" y="253" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="18">▸ 月付与年付套餐：如何平衡单价优惠与长期风险</text>
+  <rect x="80" y="294" width="800" height="58" rx="6" fill="#0b1120" stroke="#1f2b45"/>
+  <text x="108" y="329" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="18">▸ 常见宣传话术辨析：无限流量、真原生与伪专线</text>
+  <rect x="80" y="370" width="800" height="58" rx="6" fill="#0b1120" stroke="#1f2b45"/>
+  <text x="108" y="405" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="18">▸ 主用与备用节点搭配及日常订阅安全管理</text>
+</svg>

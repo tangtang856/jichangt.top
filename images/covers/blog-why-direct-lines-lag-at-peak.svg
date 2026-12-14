@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#1c1917"/>
+  <rect x="28" y="28" width="904" height="484" rx="14" fill="#292524" stroke="#44403c" stroke-width="2"/>
+  <rect x="28" y="28" width="8" height="484" rx="4" fill="#fb7185"/>
+  <text x="72" y="106" fill="#fb7185" font-family="ui-monospace, monospace" font-size="16" font-weight="700">06 / BLOG · 专题观察 · #204</text>
+  <text x="72" y="182" fill="#fafaf9" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">公网直连节点为什么白天跑满宽带</text>
+  <text x="72" y="232" fill="#fafaf9" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">、晚上 8 点后却频繁卡顿</text>
+  <rect x="72" y="268" width="72" height="5" rx="2.5" fill="#fb7185"/>
+  <text x="72" y="320" fill="#a8a29e" font-family="system-ui, sans-serif" font-size="17">jichangt.top · 独立图文与实测档案</text>
+  <rect x="72" y="420" width="210" height="40" rx="8" fill="#1c1917" stroke="#44403c"/>
+  <text x="92" y="446" fill="#fda4af" font-family="ui-monospace, monospace" font-size="15" font-weight="700">VERIFIED 2026-12</text>
+  <g>
+        <polygon points="580,430 580,354 630,256 680,323 730,225 780,292 830,359 880,261 880,430" fill="#fb7185" opacity="0.14"/>
+        <polyline points="580,354 630,256 680,323 730,225 780,292 830,359 880,261" fill="none" stroke="#fb7185" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="580" cy="354" r="5" fill="#fda4af"/><circle cx="630" cy="256" r="5" fill="#fda4af"/><circle cx="680" cy="323" r="5" fill="#fda4af"/><circle cx="730" cy="225" r="5" fill="#fda4af"/><circle cx="780" cy="292" r="5" fill="#fda4af"/><circle cx="830" cy="359" r="5" fill="#fda4af"/><circle cx="880" cy="261" r="5" fill="#fda4af"/>
+      </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#0b1120"/>
+  <rect x="36" y="36" width="888" height="468" rx="10" fill="#131c31" stroke="#1f2b45" stroke-width="2"/>
+  <rect x="36" y="36" width="888" height="6" fill="#10b981"/>
+  <text x="80" y="112" fill="#10b981" font-family="ui-monospace, monospace" font-size="17" font-weight="700">04 // KNOWLEDGE BASE</text>
+  <text x="80" y="162" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="800">线路架构与主流传输协议图解</text>
+  <g transform="translate(80, 220)">
+    <rect width="182" height="190" rx="8" fill="#0b1120" stroke="#10b981"/>
+    <text x="91" y="84" text-anchor="middle" fill="#10b981" font-family="ui-monospace, monospace" font-size="20" font-weight="700">IEPL/IPLC</text>
+    <text x="91" y="122" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">内网跨境专线</text>
+    <rect x="206" width="182" height="190" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="297" y="84" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="20" font-weight="700">VLESS</text>
+    <text x="297" y="122" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="15">现代轻量协议</text>
+    <rect x="412" width="182" height="190" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="503" y="84" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="20" font-weight="700">TROJAN</text>
+    <text x="503" y="122" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="15">TLS 标准握手</text>
+    <rect x="618" width="182" height="190" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+    <text x="709" y="84" text-anchor="middle" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="20" font-weight="700">HYSTERIA2</text>
+    <text x="709" y="122" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="15">弱网 UDP 加速</text>
+  </g>
+</svg>

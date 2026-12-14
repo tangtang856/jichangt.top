@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#0b1120"/>
+  <rect x="36" y="36" width="888" height="468" rx="10" fill="#131c31" stroke="#1f2b45" stroke-width="2"/>
+  <rect x="36" y="36" width="888" height="6" fill="#10b981"/>
+  <text x="80" y="112" fill="#10b981" font-family="ui-monospace, monospace" font-size="17" font-weight="700">03 // BENCHMARK REVIEWS</text>
+  <text x="80" y="162" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="800">晚高峰实测曲线与延迟观察</text>
+  <g stroke="#1f2b45" stroke-width="1">
+    <line x1="80" y1="240" x2="880" y2="240"/>
+    <line x1="80" y1="300" x2="880" y2="300"/>
+    <line x1="80" y1="360" x2="880" y2="360"/>
+    <line x1="80" y1="420" x2="880" y2="420"/>
+  </g>
+  <polyline points="100,390 220,340 340,355 460,275 580,295 700,245 840,260" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="220" cy="340" r="6" fill="#10b981"/>
+  <circle cx="460" cy="275" r="6" fill="#10b981"/>
+  <circle cx="700" cy="245" r="6" fill="#f59e0b"/>
+  <text x="80" y="465" fill="#9ca3af" font-family="ui-monospace, monospace" font-size="15">IDLE 14:00  ·  PEAK 20:30–23:00  ·  HK / JP / SG / US</text>
+</svg>

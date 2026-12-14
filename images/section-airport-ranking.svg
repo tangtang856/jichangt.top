@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#0b1120"/>
+  <rect x="36" y="36" width="888" height="468" rx="10" fill="#131c31" stroke="#1f2b45" stroke-width="2"/>
+  <rect x="36" y="36" width="888" height="6" fill="#10b981"/>
+  <text x="80" y="112" fill="#10b981" font-family="ui-monospace, monospace" font-size="17" font-weight="700">02 // RANKING MATRIX</text>
+  <text x="80" y="162" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="800">综合排行四维评分权重</text>
+  <g transform="translate(80, 214)">
+    <text x="0" y="24" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="18" font-weight="600">晚高峰稳定性 · 35%</text>
+    <rect x="240" y="4" width="550" height="26" rx="4" fill="#0b1120" stroke="#1f2b45"/>
+    <rect x="240" y="4" width="440" height="26" rx="4" fill="#10b981"/>
+    <text x="0" y="88" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="18" font-weight="600">线路与延迟表现 · 25%</text>
+    <rect x="240" y="68" width="550" height="26" rx="4" fill="#0b1120" stroke="#1f2b45"/>
+    <rect x="240" y="68" width="350" height="26" rx="4" fill="#059669"/>
+    <text x="0" y="152" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="18" font-weight="600">套餐与价格透明 · 20%</text>
+    <rect x="240" y="132" width="550" height="26" rx="4" fill="#0b1120" stroke="#1f2b45"/>
+    <rect x="240" y="132" width="280" height="26" rx="4" fill="#34d399"/>
+    <text x="0" y="216" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="18" font-weight="600">协议与维护响应 · 20%</text>
+    <rect x="240" y="196" width="550" height="26" rx="4" fill="#0b1120" stroke="#1f2b45"/>
+    <rect x="240" y="196" width="280" height="26" rx="4" fill="#f59e0b"/>
+  </g>
+</svg>

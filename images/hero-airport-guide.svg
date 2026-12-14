@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#f1f5f9"/>
+  <rect x="36" y="36" width="888" height="468" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="190" cy="270" r="82" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="190" y="264" text-anchor="middle" fill="#1d4ed8" font-family="system-ui, sans-serif" font-size="22" font-weight="700">本地终端</text>
+  <text x="190" y="294" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="15">分流与订阅管理</text>
+  <line x1="272" y1="270" x2="398" y2="270" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="398" y="196" width="164" height="148" rx="16" fill="#1d4ed8"/>
+  <text x="480" y="262" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">中转 / 专线</text>
+  <text x="480" y="294" text-anchor="middle" fill="#dbeafe" font-family="system-ui, sans-serif" font-size="15">IEPL · IPLC · BGP</text>
+  <line x1="562" y1="270" x2="688" y2="270" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="770" cy="270" r="82" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+  <text x="770" y="264" text-anchor="middle" fill="#166534" font-family="system-ui, sans-serif" font-size="22" font-weight="700">落地节点</text>
+  <text x="770" y="294" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="15">港 / 日 / 新 / 美</text>
+  <text x="480" y="112" text-anchor="middle" fill="#0f172a" font-family="system-ui, sans-serif" font-size="28" font-weight="800">机场节点链路结构与选型观察</text>
+  <text x="480" y="454" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="16">jichangt.top · 理性对比线路类型、协议支持与晚高峰稳定性</text>
+</svg>

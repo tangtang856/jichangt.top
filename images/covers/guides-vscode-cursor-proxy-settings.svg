@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#0b1120"/>
+  <rect x="28" y="28" width="904" height="484" rx="14" fill="#131c31" stroke="#1f2b45" stroke-width="2"/>
+  <rect x="28" y="28" width="8" height="484" rx="4" fill="#10b981"/>
+  <text x="72" y="106" fill="#10b981" font-family="ui-monospace, monospace" font-size="16" font-weight="700">05 / GUIDE · 实操教程 · #089</text>
+  <text x="72" y="182" fill="#ffffff" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">VS Code 与 Curso</text>
+  <text x="72" y="232" fill="#ffffff" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">r 配置 HTTP 代理解决…</text>
+  <rect x="72" y="268" width="72" height="5" rx="2.5" fill="#10b981"/>
+  <text x="72" y="320" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="17">jichangt.top · 独立图文与实测档案</text>
+  <rect x="72" y="420" width="210" height="40" rx="8" fill="#0b1120" stroke="#1f2b45"/>
+  <text x="92" y="446" fill="#34d399" font-family="ui-monospace, monospace" font-size="15" font-weight="700">VERIFIED 2026-12</text>
+  <g>
+        <circle cx="740" cy="285" r="50" fill="none" stroke="#1f2b45" stroke-width="2"/>
+        <circle cx="740" cy="285" r="98" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="8 6" opacity="0.7"/>
+        <circle cx="740" cy="285" r="146" fill="none" stroke="#1f2b45" stroke-width="2"/>
+        <line x1="740" y1="285" x2="787" y2="422" stroke="#34d399" stroke-width="2"/>
+        <circle cx="740" cy="285" r="10" fill="#10b981"/>
+        <circle cx="703" cy="372" r="8" fill="#34d399"/>
+        <circle cx="787" cy="422" r="9" fill="#10b981"/>
+      </g>
+</svg>

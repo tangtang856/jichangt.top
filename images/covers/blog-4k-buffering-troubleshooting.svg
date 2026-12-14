@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#27172b"/>
+  <rect x="28" y="28" width="904" height="484" rx="14" fill="#3b2242" stroke="#52305c" stroke-width="2"/>
+  <rect x="28" y="28" width="8" height="484" rx="4" fill="#e879f9"/>
+  <text x="72" y="106" fill="#e879f9" font-family="ui-monospace, monospace" font-size="16" font-weight="700">06 / BLOG · 专题观察 · #108</text>
+  <text x="72" y="182" fill="#fdf4ff" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">看 4K 视频频繁转圈缓冲？区</text>
+  <text x="72" y="232" fill="#fdf4ff" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800">分本地解码、节点单线程与 D…</text>
+  <rect x="72" y="268" width="72" height="5" rx="2.5" fill="#e879f9"/>
+  <text x="72" y="320" fill="#e9d5ff" font-family="system-ui, sans-serif" font-size="17">jichangt.top · 独立图文与实测档案</text>
+  <rect x="72" y="420" width="210" height="40" rx="8" fill="#27172b" stroke="#52305c"/>
+  <text x="92" y="446" fill="#f0abfc" font-family="ui-monospace, monospace" font-size="15" font-weight="700">VERIFIED 2026-12</text>
+  <g><rect x="580" y="175" width="300" height="26" rx="13" fill="#27172b" stroke="#52305c"/>
+                <rect x="580" y="175" width="194" height="26" rx="13" fill="#e879f9" opacity="0.85"/><rect x="580" y="237" width="300" height="26" rx="13" fill="#27172b" stroke="#52305c"/>
+                <rect x="580" y="237" width="231" height="26" rx="13" fill="#f0abfc" opacity="0.85"/><rect x="580" y="299" width="300" height="26" rx="13" fill="#27172b" stroke="#52305c"/>
+                <rect x="580" y="299" width="268" height="26" rx="13" fill="#e879f9" opacity="0.85"/><rect x="580" y="361" width="300" height="26" rx="13" fill="#27172b" stroke="#52305c"/>
+                <rect x="580" y="361" width="130" height="26" rx="13" fill="#f0abfc" opacity="0.85"/></g>
+</svg>

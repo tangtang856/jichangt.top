@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程 | 使用教程 - jichangt.top</title>
+  <meta name="description" content="Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程：分步骤详解客户端下载、订阅导入、规则分流模式开启与断连自检排查方法。">
+  <link rel="canonical" href="https://jichangt.top/guides/win-tun-mode-enable-guide.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="机场通 · jichangt.top">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程 | 使用教程 - jichangt.top">
+  <meta property="og:description" content="Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程：分步骤详解客户端下载、订阅导入、规则分流模式开启与断连自检排查方法。">
+  <meta property="og:url" content="https://jichangt.top/guides/win-tun-mode-enable-guide.html">
+  <meta property="og:image" content="https://jichangt.top/images/covers/guides-win-tun-mode-enable-guide.svg">
+  <meta property="article:published_time" content="2026-12-06T00:00:00+08:00">
+  <meta property="article:modified_time" content="2026-12-09T00:00:00+08:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程 | 使用教程 - jichangt.top">
+  <meta name="twitter:description" content="Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程：分步骤详解客户端下载、订阅导入、规则分流模式开启与断连自检排查方法。">
+  <meta name="twitter:image" content="https://jichangt.top/images/covers/guides-win-tun-mode-enable-guide.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichangt.top/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://jichangt.top/guides/index.html"},{"@type":"ListItem","position":3,"name":"Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程","description":"Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程：分步骤详解客户端下载、订阅导入、规则分流模式开启与断连自检排查方法。","url":"https://jichangt.top/guides/win-tun-mode-enable-guide.html","datePublished":"2026-12-06T00:00:00+08:00","dateModified":"2026-12-09T00:00:00+08:00","inLanguage":"zh-CN","articleSection":"使用教程","author":{"@type":"Organization","name":"jichangt.top 编辑部"},"publisher":{"@type":"Organization","name":"机场通 · jichangt.top"}}</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="masthead">
+    <div class="wrap masthead-top">
+      <a class="site-brand" href="../index.html" aria-label="机场通 首页">
+        <span class="brand-badge" aria-hidden="true">JT</span>
+        <span>
+          <span class="brand-title">机场通 · jichangt.top</span>
+          <span class="brand-sub">首选机场推荐 · 16家节点资费排行与实测门户</span>
+        </span>
+      </a>
+      <form class="masthead-search" action="../search/index.html" method="get" role="search">
+        <label for="masthead-q" class="skip-link">站内搜索</label>
+        <input id="masthead-q" type="search" name="q" placeholder="搜索文章、客户端教程或 16 家品牌..." autocomplete="off">
+        <button type="submit">检索</button>
+      </form>
+            <!-- CONTACT_POPOVER_START -->
+      <details class="contact-popover">
+        <summary class="contact-trigger" aria-label="展开联络我们面板">
+          <span class="contact-dot" aria-hidden="true"></span>
+          <span>联络我们</span>
+        </summary>
+        <div class="contact-card" role="dialog" aria-label="官方联络方式">
+          <p class="contact-card-title">官方联络与商务合作</p>
+          <p class="contact-card-sub">支持品牌收录测评、资费勘误反馈与推广合作咨询，通常 24 小时内响应。</p>
+          <div class="contact-btn-stack">
+            <a class="contact-channel contact-channel-gmail" href="mailto:xintangtang888@gmail.com">
+              <span>
+                <span class="contact-ch-label">Gmail 官方邮箱</span>
+                <span class="contact-ch-val">xintangtang888@gmail.com</span>
+              </span>
+              <span class="contact-ch-arrow">发邮件 ↗</span>
+            </a>
+            <a class="contact-channel contact-channel-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+              <span>
+                <span class="contact-ch-label">Telegram 即时沟通</span>
+                <span class="contact-ch-val">@xintangtang</span>
+              </span>
+              <span class="contact-ch-arrow">打开 TG ↗</span>
+            </a>
+          </div>
+          <div class="contact-card-foot">
+            <span>请注明来意与页面链接</span>
+            <a href="../contact/index.html">完整联系页 →</a>
+          </div>
+        </div>
+      </details>
+      <!-- CONTACT_POPOVER_END -->
+      <div class="masthead-utils">
+        <a href="../tags/index.html">标签归档</a>
+        <a href="../about/index.html">关于</a>
+        <a href="../contact/index.html">联系</a>
+      </div>
+      <details class="mobile-drawer">
+        <summary>☰ 栏目导航</summary>
+        <nav class="mobile-drawer-panel" aria-label="移动端导航">
+          <ul class="mobile-drawer-links">
+            <li><a href="../index.html">首页门户</a></li>
+            <li><a href="../recommend/index.html">01 机场推荐</a></li>
+            <li><a href="../ranking/index.html">02 机场排行</a></li>
+            <li><a href="../reviews/index.html">03 机场测评</a></li>
+            <li><a href="../knowledge/index.html">04 知识库</a></li>
+            <li><a href="../guides/index.html" class="active">05 使用教程</a></li>
+            <li><a href="../blog/index.html">06 博客文章</a></li>
+            <li><a href="../tags/index.html">标签归档</a></li>
+            <li><a href="../search/index.html">站内搜索</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <nav class="subnav-bar" aria-label="全站主导航">
+    <div class="wrap"><div class="subnav-list">
+      <a href="../index.html" class="subnav-link">首页门户</a>
+      <a href="../recommend/index.html" class="subnav-link">01 机场推荐</a>
+      <a href="../ranking/index.html" class="subnav-link">02 机场排行</a>
+      <a href="../reviews/index.html" class="subnav-link">03 机场测评</a>
+      <a href="../knowledge/index.html" class="subnav-link">04 知识库</a>
+      <a href="../guides/index.html" class="subnav-link active" aria-current="page">05 使用教程</a>
+      <a href="../blog/index.html" class="subnav-link">06 博客文章</a>
+    </div></div>
+  </nav>
+  <main id="main-content" class="main-area">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑导航"><ol>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="index.html">使用教程</a></li>
+        <li><span aria-current="page">Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程</span></li>
+      </ol></nav>
+      <div class="article-grid-shell">
+        <div>
+          <article class="article-paper">
+            <header class="article-top">
+              <a href="index.html" class="pill">05 · Windows教程</a>
+              <h1>Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程</h1>
+              <div class="article-meta">
+                <span>作者：jichangt.top 编辑部</span>
+                <span>发布于 <time datetime="2026-12-06">2026-12-06</time></span>
+                <span>更新于 <time datetime="2026-12-09">2026-12-09</time></span>
+                <span>预计阅读 3 分钟</span>
+              </div>
+            </header>
+            <section class="takeaway-box"><p class="takeaway-label">教程要点</p><p>面向新手与进阶用户的「Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程」，按前置准备、核心配置步骤与常见报错排查三步拆解，确保一次配置顺畅可用。</p></section>
+            <figure class="article-figure">
+              <img src="../images/covers/guides-win-tun-mode-enable-guide.svg" alt="Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程" width="960" height="540" decoding="async">
+              <figcaption>Windows教程 · 标准化配置与排障步骤</figcaption>
+            </figure>
+            <div class="prose">
+      <p>本教程面向 <strong>Windows教程</strong> 场景，详细说明「<strong>Windows 客户端开启 TUN 虚拟网卡模式及服务安装步骤教程</strong>」的标准操作流程。按步骤完成后，可顺畅接入 <a href="../reviews/civet.html">灵猫</a> 等本站收录的全部 16 家主流机场订阅。</p>
+      <h2 id="step-1">第一步：环境准备与订阅获取</h2>
+      <ol>
+        <li><strong>获取官方客户端</strong>：从开源项目官方 Release 页面或正规应用商店安装最新稳定版，避免第三方不明安装包。</li>
+        <li><strong>复制有效订阅链接</strong>：登录服务商用户中心（如 <a href="../recommend/index.html">16 家首选机场推荐</a> 中任意已购服务），复制对应客户端格式的订阅 URL。</li>
+        <li><strong>核对系统时间</strong>：在设备设置中开启「自动设置日期与时间」，避免 TLS/VLESS 协议握手失败。</li>
+      </ol>
+      <h2 id="step-2">第二步：核心配置与分流设置</h2>
+      <ol>
+        <li><strong>导入配置文件</strong>：在客户端「配置 / Profiles」栏粘贴订阅链接并点击导入，等待节点列表拉取完成。</li>
+        <li><strong>切换规则模式（Rule）</strong>：确保处于「规则分流」而非长期「全局模式」，保证国内网站直连、海外服务走节点。</li>
+        <li><strong>执行 URL 延迟测速</strong>：对香港、日本、新加坡、美国等常用分组执行 HTTPS 连通性测速，优先选择低延迟且稳定的节点。</li>
+        <li><strong>启用系统代理或 TUN</strong>：日常浏览器访问开启系统代理即可；命令行、桌面客户端或游戏场景按需开启 TUN 虚拟网卡模式。</li>
+      </ol>
+      <h2 id="step-3">第三步：常见问题与快速排障</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>常见现象</th><th>优先排查点</th><th>建议处理方式</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>导入订阅报超时</td><td>本地是否开着旧代理或域名变更</td><td>先关闭代理直连重试，或从后台重新复制最新订阅</td></tr>
+            <tr><td>已连接但打不开网页</td><td>系统时间偏差 / 浏览器插件冲突</td><td>校准系统时间、停用浏览器多余代理插件并切换地区节点</td></tr>
+            <tr><td>晚高峰速度明显下降</td><td>单节点拥堵或协议受限</td><td>在分组内切换至其他入口节点，或尝试 Trojan / VLESS / Hysteria2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>延伸阅读：<a href="../blog/ai-tools-chatgpt-claude-access.html">稳定使用 ChatGPT、Claude 与 Gemini：机场节点地区与协议选型</a> · <a href="connection-troubleshooting-checklist.html">六步客户端自检排障清单</a>。</p></div>
+            <footer class="article-end">
+              <ul class="tag-row">
+                <li><a href="../tags/index.html#tag-e4bdbfe794a8" class="tag">#使用教程</a></li>
+                <li><a href="../tags/index.html#tag-57696e646f77" class="tag">#Windows教程</a></li>
+                <li><a href="../tags/index.html#tag-e8a784e58899" class="tag">#规则分流</a></li>
+                <li><a href="../tags/index.html#tag-e5aea2e688b7" class="tag">#客户端配置</a></li>
+              </ul>
+              <a href="index.html" style="font-size: 0.88rem; font-weight: 700;">← 返回使用教程</a>
+            </footer>
+          </article>
+          <!-- INTERLINK_NAV_START -->
+          <nav class="prev-next-nav" aria-label="上一篇与下一篇文章导航">
+            <a class="pn-card pn-prev" href="win-terminal-cmd-powershell-proxy.html" rel="prev">
+              <span class="pn-label">← 上一篇（使用教程）</span>
+              <span class="pn-title">Windows PowerShell、CMD 与 Git 命令行走本地代理配置教程</span>
+            </a>
+            <a class="pn-card pn-next" href="win-v2rayn-beginner-guide.html" rel="next">
+              <span class="pn-label">下一篇（使用教程）→</span>
+              <span class="pn-title">Windows 端 v2rayN 配置 VLESS / Trojan / Shadowsocks 节点教程</span>
+            </a>
+          </nav>
+
+          <section class="cross-hub" aria-label="站内关联阅读与核心导航">
+            <div class="cross-hub-head">
+              <h2>继续浏览 · 站内相关推荐</h2>
+              <a href="index.html" style="font-size: 0.84rem; font-weight: 700;">查看全部使用教程（82 篇）→</a>
+            </div>
+            <div class="cross-grid">
+              <div class="cross-col">
+                <h3>同栏目推荐阅读</h3>
+                <ul>
+                  <li>· <a href="wsl2-windows-proxy-bridge.html">Windows WSL2 共享宿主机代理端口实现终端无缝访问配置教程</a></li>
+                  <li>· <a href="android-auto-latency-group.html">Android 客户端启用自动测速分组实现晚高峰自动切最优节点</a></li>
+                  <li>· <a href="android-flclash-quick-guide.html">Android 端 FlClash 安装、导入订阅与切换规则模式步骤指南</a></li>
+                  <li>· <a href="../blog/index.html">切换栏目：进入博客文章 →</a></li>
+                </ul>
+              </div>
+              <div class="cross-col">
+                <h3>核心榜单与实用入口</h3>
+                <ul>
+                  <li>· <a href="../reviews/breezenet.html">#1 微风网络 Breezenet（¥8/200GB IEPL 专线）</a></li>
+                  <li>· <a href="../reviews/tiaotiaoyu.html">#16 跳跳鱼加速器（不限流量 · 本站永久 6 折）</a></li>
+                  <li>· <a href="../knowledge/transit-vs-iepl-iplc-explained.html">中转、直连与 IEPL/IPLC 专线区别科普</a></li>
+                  <li>· <a href="../guides/client-subscription-setup-guide.html">多平台客户端订阅导入与分流规则教程</a></li>
+                </ul>
+              </div>
+            </div>
+          </section>
+          <!-- INTERLINK_NAV_END -->
+        </div>
+        <aside class="toc-rail" aria-label="教程目录与热门品牌">
+          <nav class="toc-card" aria-label="教程目录">
+            <p class="rail-title">步骤目录</p>
+            <ul class="toc-list">
+              <li class="d2"><a href="#step-1">第一步：前置准备</a></li>
+              <li class="d2"><a href="#step-2">第二步：核心配置步骤</a></li>
+              <li class="d2"><a href="#step-3">第三步：排障与核对</a></li>
+            </ul>
+          </nav>
+          <div class="toc-card">
+            <p class="rail-title">推荐配套机场</p>
+            <ul class="rail-nav">
+              <li><a href="../reviews/breezenet.html"><span>#1 微风网络 Breezenet</span><span class="rail-count">¥8/月起</span></a></li>
+              <li><a href="../reviews/twilight.html"><span>#2 暮光网络</span><span class="rail-count">¥20/月起</span></a></li>
+              <li><a href="../reviews/flycat.html"><span>#3 飞猫云</span><span class="rail-count">¥7/月起</span></a></li>
+              <li><a href="../reviews/dalaoyun.html"><span>#4 大佬云</span><span class="rail-count">¥18/月起</span></a></li>
+              <li><a href="../reviews/wuyou.html"><span>#5 无忧</span><span class="rail-count">¥19/月起</span></a></li>
+              <li><a href="../reviews/civet.html"><span>#6 灵猫</span><span class="rail-count">¥25/月起</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-head">机场通 · jichangt.top</p>
+          <p style="margin: 0 0 0.7rem;">整理 16 家主流机场节点价格、流量套餐、实测体验、100+ 篇深度专题文章与 80+ 篇多平台客户端使用教程。</p>
+          <p style="margin: 0; font-size: 0.82rem;">官方地址：<a href="https://jichangt.top/">https://jichangt.top</a></p>
+        </div>
+        <div>
+          <p class="footer-head">核心栏目</p>
+          <ul class="footer-list">
+            <li><a href="../recommend/index.html">01 · 机场推荐</a></li>
+            <li><a href="../ranking/index.html">02 · 机场排行</a></li>
+            <li><a href="../reviews/index.html">03 · 机场测评</a></li>
+            <li><a href="../knowledge/index.html">04 · 知识库</a></li>
+            <li><a href="../guides/index.html">05 · 使用教程</a></li>
+            <li><a href="../blog/index.html">06 · 博客文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-head">索引与说明</p>
+          <ul class="footer-list">
+            <li><a href="../search/index.html">站内搜索</a></li>
+            <li><a href="../tags/index.html">标签归档</a></li>
+            <li><a href="../about/index.html">关于本站</a></li>
+            <li><a href="../contact/index.html">联系我们</a></li>
+            <li><a href="../privacy/index.html">隐私说明</a></li>
+            <li><a href="../sitemap.xml">站点地图</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-foot">
+        <span>© 2026 jichangt.top · 纯静态 HTML + 原生 CSS 构建</span>
+        <span>提示：套餐价格与节点状态随服务商调整变化，请以各品牌官网实时公告为准。</span>
+      </div>
+    </div>
+  </footer>
+  <a class="back-top" href="#top" aria-label="返回页面顶部">↑ 顶部</a>
+</body>
+</html>
